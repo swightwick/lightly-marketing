@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- LCP image: discoverable immediately by the preload scanner, before
+         the GTM script (which blocks the parser) or the app's JS bundle
+         (which would otherwise be the first thing to request it). -->
+    <link rel="preload" as="image" href="/screens/presets-overview.png" fetchpriority="high" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#faf9f7" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lightly — a simple, lightweight Mac app for Philips Hue. Quick access to your rooms and lights, with desktop widgets." />
+    <link rel="canonical" href="https://lightlyapp.dev/" />
+    <meta property="og:url" content="https://lightlyapp.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lightly" />
+    <meta property="og:title" content="Lightly — Philips Hue for Mac" />
+    <meta property="og:description" content="A simple, lightweight Mac app for Philips Hue. Quick access to your rooms and lights, with desktop widgets." />
+    <meta property="og:image" content="https://lightlyapp.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lightly — a simple Mac app for Philips Hue" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lightly — Philips Hue for Mac" />
+    <meta name="twitter:description" content="A simple, lightweight Mac app for Philips Hue. Quick access to your rooms and lights, with desktop widgets." />
+    <meta name="twitter:image" content="https://lightlyapp.dev/og-image.png" />
+    <title>Lightly — Philips Hue for Mac</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
