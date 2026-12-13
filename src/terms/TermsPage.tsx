@@ -72,6 +72,55 @@ function TermsPage() {
         </p>
       </LegalSection>
 
+      <LegalSection heading="Credits">
+        <p>
+          Lightly's interface is built with React, styled with{" "}
+          <a
+            href="https://tailwindcss.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-900 underline underline-offset-2"
+          >
+            Tailwind CSS
+          </a>
+          , and uses Radix UI and Framer Motion for accessible, animated
+          components, with icons from Lucide.
+        </p>
+        <p>
+          The glass effects throughout the app come from{" "}
+          <a
+            href="https://liquidglass.onemorethink.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-900 underline underline-offset-2"
+          >
+            Liquid Glass UI
+          </a>{" "}
+          by Bilal Gürsen, used under its MIT license.
+        </p>
+        <p>
+          Text is set in{" "}
+          <a
+            href="https://fonts.google.com/specimen/Geist"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-900 underline underline-offset-2"
+          >
+            Geist
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://fonts.google.com/specimen/Bricolage+Grotesque?preview.script=Latn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-900 underline underline-offset-2"
+          >
+            Bricolage Grotesque
+          </a>
+          , both from Google Fonts.
+        </p>
+      </LegalSection>
+
       <LegalSection heading="Contact">
         <p>
           Questions about these terms? Reach out at{" "}
