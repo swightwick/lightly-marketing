@@ -58,11 +58,12 @@ function PrivacyPage() {
 
       <LegalSection heading="Desktop widgets">
         <p>
-          If you add one of Lightly's desktop widgets, the app writes a small
-          snapshot of your rooms and favorited presets to a local storage
-          container shared between the app and the widget, purely so the
-          widget can display it without reopening the app. This snapshot
-          never leaves your Mac.
+          If you add one of Lightly's desktop widgets, the app duplicates
+          your bridge's address and access key, along with your rooms and
+          favorited presets, into a second Keychain item shared with the
+          widget via a private access group, so the widget can display your
+          lights and control them directly without reopening the app. This
+          stays in the macOS Keychain on your Mac and never leaves it.
         </p>
       </LegalSection>
 
