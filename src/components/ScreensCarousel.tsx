@@ -18,12 +18,12 @@ const SCREENS = [
     alt: "Lightly saving the current light levels as a new preset",
   },
   {
-    src: "/screens/settings-panel.png",
-    alt: "Lightly's Settings panel showing the room list, accent colors, and bridge connection status",
-  },
-  {
     src: "/screens/settings-links.png",
     alt: "Lightly's Settings panel scrolled down to the Help, Terms, and Privacy links",
+  },
+  {
+    src: "/screens/settings-panel.png",
+    alt: "Lightly's Settings panel showing the room list, accent colors, and bridge connection status",
   },
 ];
 
